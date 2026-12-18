@@ -6,3 +6,18 @@
 .collection{margin-top:40px}.collection[hidden]{display:none}.collection-heading{display:flex;align-items:baseline;justify-content:space-between;gap:15px;border-bottom:1px solid #d9d1c6;margin-bottom:18px;padding-bottom:8px}.collection-heading h3{font-size:22px;line-height:1.25;margin:0}.collection-heading span,.art-count{font-size:14px;color:var(--muted)}.gallery{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));align-items:start}.art.wide{grid-column:span 2}.art.wide img{aspect-ratio:16/10}.art button:focus-visible{outline-offset:-4px}.viewer-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}#viewCount{font-size:13px;color:var(--muted)}#artViewer img{max-height:72vh;min-width:0}.filters button:hover,#artViewer button:hover{border-color:var(--accent)}@media(max-width:650px){.art.wide{grid-column:span 1}.collection-heading h3{font-size:19px}.gallery{grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:12px}.art figcaption{padding:10px 12px;font-size:14px}.viewer-controls button{font-size:13px!important;padding:6px 9px!important}html{scroll-padding-top:135px}}@media(prefers-reduced-motion:reduce){.art img{transition:none}.art button:hover img{transform:none}}
 
 .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:24px}.contact-link{display:block;background:var(--panel);border:1px solid #A69B8D55;padding:18px 20px;border-radius:12px;color:var(--text);overflow-wrap:anywhere}.contact-link:hover{border-color:var(--accent)}.contact-link small{display:block;color:var(--muted);font-size:13px;margin-bottom:4px}.contact-link strong{font-weight:650}.contact-link.disabled{opacity:.7;cursor:default}.contact-link.disabled:hover{border-color:#A69B8D55}.contact-link:focus-visible{outline-offset:3px}.art img{background:#E6DFD5}.viewer-note{font-size:13px;color:var(--muted)}.motion-label{display:inline-block;padding:2px 8px;margin-left:4px;border:1px solid #d9d1c6;border-radius:20px;font-size:11px;color:var(--muted)}
+
+.portrait {
+    display: block;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: 30px;
+}
+
+.portrait img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
